@@ -159,6 +159,101 @@ footer{margin-top:70px;border-top:1px solid var(--line);padding:38px 0 110px;col
  .gallery figcaption{opacity:1}
 }
 @media(max-width:460px){.cards{grid-template-columns:1fr 1fr;gap:10px}.card .ph{aspect-ratio:3/4}.special .ph{flex-basis:34%}}
+/* ---- Readability, alignment & colour-grading pass ---- */
+:root{--gold:#e2bd6e;--gold2:#f7dc9a;--cream:#fff6df;--muted:#e6d3a8;--line:rgba(226,189,110,.45)}
+html,body{overflow-x:clip}
+body{font-size:16px;line-height:1.5}
+img{filter:saturate(1.22) contrast(1.07) brightness(1.08)}
+.slide img{filter:saturate(1.34) contrast(1.1) brightness(1.17)}
+.hero::after{background:linear-gradient(180deg,rgba(10,8,5,.42),rgba(10,8,5,.06) 30%,rgba(10,8,5,.52) 60%,rgba(10,8,5,.92) 88%,var(--bg))}
+.topbar-in{gap:16px}
+.brand{min-width:0}
+.brand b{font-size:20px}
+.brand>span{font-size:11px;letter-spacing:.26em;color:var(--muted)}
+.nav a{padding:14px 2px;font-size:15px;color:#efdfba}
+.btn{min-height:50px;padding:13px 26px;font-size:15.5px}
+.pills{margin-bottom:20px}
+.pill{background:rgba(5,4,2,.74);padding:10px 18px;font-size:14px;letter-spacing:.06em;line-height:1.4;color:var(--cream);backdrop-filter:blur(6px)}
+.hero h1{margin:0 0 8px;text-shadow:0 4px 34px rgba(0,0,0,.85)}
+.hero .sub{letter-spacing:.28em;color:#fff8e6;font-weight:500;text-shadow:0 2px 16px rgba(0,0,0,.9)}
+.hero p{font-weight:400;color:#fff6df;line-height:1.6;margin:18px 0 20px;text-shadow:0 2px 16px rgba(0,0,0,.9)}
+.hero-dots{position:static;display:flex;gap:10px;margin:2px 2px 18px}
+.hero-dots button{width:48px;height:44px;min-height:44px;border-radius:8px;background:linear-gradient(rgba(255,246,223,.5),rgba(255,246,223,.5)) center/100% 6px no-repeat}
+.hero-dots button.on{background:linear-gradient(var(--gold2),var(--gold2)) center/100% 7px no-repeat}
+.bookbar{display:grid;grid-template-columns:1.2fr 1fr 1fr auto;align-items:end;gap:10px;background:rgba(8,6,3,.84);padding:14px}
+.bookbar label{flex:none;min-width:0;font-size:12.5px;letter-spacing:.14em;color:#f0ddae;padding:0}
+.bookbar input,.bookbar select{width:100%;min-width:0;min-height:48px;padding:0 12px;background:rgba(255,255,255,.06);border:1px solid rgba(226,189,110,.35);border-radius:10px;color:var(--cream)}
+.bookbar .btn{min-height:50px;align-self:end}
+.bookbar select option:disabled,form select option:disabled{color:#b3a582}
+.hero-cta{margin-top:18px;gap:12px}
+.sec-head p,.card p,.special p,.split p,.reserve p{font-weight:400}
+.sec-head p{font-size:17.5px;line-height:1.6}
+.card p,.special p{font-size:16px;line-height:1.55}
+.tab{min-height:50px;padding:12px 24px;font-size:16px;background:rgba(255,255,255,.04)}
+.menu-search{min-height:50px}
+.menu-search input{font-size:16px;min-height:48px}
+.menu-search input::placeholder,form input::placeholder{color:#dcc79c;opacity:1}
+.menu-sort{min-height:50px;font-size:15px;padding:0 16px;max-width:100%}
+.mi b{font-size:17.5px}
+.mi small{font-size:15.5px;font-weight:400;line-height:1.5}
+.mi .cat{font-size:11.5px;padding:3px 10px}
+.mi .p{font-size:17.5px}
+.menu-empty{font-weight:400;font-size:16.5px}
+.note{font-size:14.5px;font-weight:400}
+.chip{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;font-size:16px;color:var(--cream)}
+.split p{font-size:17px}
+.stats div span{font-size:13px}
+.gallery figcaption{font-size:14px;padding:30px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.86))}
+.review p{font-weight:400;font-size:16.5px;color:var(--cream)}
+.review span{font-size:13.5px}
+.reserve p{font-size:16.5px}
+form label{font-size:13px;letter-spacing:.14em;color:#f0ddae}
+form input,form select{width:100%;min-width:0;min-height:54px;padding:14px 16px}
+form input:focus,form select:focus{box-shadow:0 0 0 3px rgba(226,189,110,.2)}
+.frow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.res-summary{font-size:16px;font-weight:400;line-height:1.6}
+footer{font-size:16px;line-height:1.6;padding-bottom:124px}
+.bottombar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:62px;padding:10px 4px;font-size:13.5px;color:#f2e2ba}
+.bottombar a b{font-size:21px;line-height:1}
+.lb-count{color:var(--cream);font-size:15px;text-shadow:0 2px 10px rgba(0,0,0,.9)}
+.toast{font-size:16px;padding:14px 24px}
+button:focus-visible,a:focus-visible,.tab:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+@media(max-width:860px){
+ .wrap{padding:0 18px}
+ .topbar-in{padding:10px 14px;gap:10px}
+ .brand b{font-size:15.5px;letter-spacing:.07em;white-space:nowrap}
+ .brand>span{font-size:9.5px;letter-spacing:.2em;margin-top:2px}
+ .topbar .btn{flex:none;min-height:48px;padding:10px 16px;font-size:13.5px;letter-spacing:.04em}
+ .hero-in{padding:34px 18px 96px}
+ .pills{flex-direction:column;align-items:flex-start;gap:8px;margin-bottom:18px}
+ .pill{max-width:100%;font-size:13.5px;padding:9px 15px}
+ .hero h1{font-size:clamp(42px,13vw,58px)}
+ .hero .sub{font-size:15.5px;letter-spacing:.2em;line-height:1.5}
+ .hero p{font-size:17px;margin:14px 0 18px}
+ .hero-dots{gap:8px;margin:0 0 16px}
+ .hero-dots button{width:44px}
+ .bookbar{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:12px}
+ .bookbar label:first-child{grid-column:span 2}
+ .bookbar .btn{grid-column:span 2;width:100%;min-height:52px}
+ .hero-cta{flex-wrap:nowrap;gap:10px;margin-top:14px}
+ .hero-cta .btn{flex:1;min-height:52px;padding:12px 8px;font-size:14px}
+ section{padding:54px 0 6px;scroll-margin-top:72px}
+ .menu-tools{gap:10px}
+ .tabs{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .tab{min-height:52px;padding:12px 6px;font-size:15px;line-height:1.25}
+ .menu-search{flex:1 1 170px;margin-left:0;max-width:none;order:0}
+ .menu-sort{flex:0 1 auto;max-width:46%;font-size:14.5px;padding:0 12px}
+ .reserve{padding:24px 18px}
+ .frow{gap:10px}
+ form input,form select{padding:13px 12px;font-size:15.5px}
+ .special .tx{padding:18px}
+ .wa-float{bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}
+@media(max-width:460px){
+ .brand b{font-size:14.5px}
+ .brand>span{font-size:8.8px;letter-spacing:.16em}
+ .topbar .btn{padding:10px 13px;font-size:12.5px}
+}
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
@@ -176,7 +271,7 @@ footer{margin-top:70px;border-top:1px solid var(--line);padding:38px 0 110px;col
     <a href="#gallery" data-nav="gallery">Gallery</a>
     <a href="#visit" data-nav="reserve">Visit</a>
   </nav>
-  <a class="btn btn-gold" href="#reserve" style="min-height:42px;padding:9px 22px">BOOK TABLE</a>
+  <a class="btn btn-gold" href="#reserve">BOOK TABLE</a>
 </div></header>
 
 <main id="top">
@@ -195,6 +290,7 @@ footer{margin-top:70px;border-top:1px solid var(--line);padding:38px 0 110px;col
     <h1 data-name>The Palm Burj</h1>
     <div class="sub">ROOFTOP LOUNGE &amp; RESTAURANT</div>
     <p>Dine under the <span data-city>Agra</span> sky — cabana seating, a glowing island bar, live DJ nights and North Indian, Chinese &amp; continental plates till 2 AM.</p>
+    <div class="hero-dots" id="heroDots" aria-label="Hero photos"></div>
     <div class="bookbar">
       <label>DATE<input type="date" id="bDate"></label>
       <label>GUESTS<select id="bGuests"><option>2 Guests</option><option>3 Guests</option><option>4 Guests</option><option>5 Guests</option><option>6 Guests</option><option>7+ Guests</option></select></label>
@@ -205,7 +301,6 @@ footer{margin-top:70px;border-top:1px solid var(--line);padding:38px 0 110px;col
       <a class="btn btn-gold" href="#reserve">RESERVE A TABLE</a>
       <a class="btn btn-ghost" href="#menu">EXPLORE MENU</a>
     </div>
-    <div class="hero-dots" id="heroDots" aria-label="Hero photos"></div>
   </div>
 </div>
 
